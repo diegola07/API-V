@@ -1,0 +1,11 @@
+requests
+pandas
+matplotlib
+seaborn
+plotly
+streamlit
+folium
+streamlit-folium
+python-dotenv
+pyttsx3
+textblob
